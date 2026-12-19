@@ -1,13 +1,13 @@
 {
   "key": "ai-actions",
   "name": "AI",
-  "version": "0.1.0-alpha.4",
+  "version": "0.1.0-alpha.5",
   "description": "Build actions with AI, generate text, classify chat and react to chat intents.",
   "icon": "ri:sparkling-2-line",
   "entry": "dist/index.js",
   "dependencies": [],
-  "cuesparkVersion": ">=0.1.0",
+  "cuesparkVersion": ">=0.1.0-alpha.25",
   "updateManifestUrl": "https://raw.githubusercontent.com/cuespark/plugin-ai-actions/main/manifest.json",
-  "downloadUrl": "https://github.com/cuespark/plugin-ai-actions/releases/download/v0.1.0-alpha.4/plugin-ai-actions.zip",
-  "sha256": "8cd71d3c8783c8756b2f7aea518ee2e9b087cb6a0402758d1e554e56f42d7ecd"
+  "downloadUrl": "https://github.com/cuespark/plugin-ai-actions/releases/download/v0.1.0-alpha.5/plugin-ai-actions.zip",
+  "sha256": "dbb06c3b52c7b78f20b1813086474de3eadf4e8cc1da541e09531fdbe3321206"
 }
