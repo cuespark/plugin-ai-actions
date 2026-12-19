@@ -9,5 +9,5 @@
   "cuesparkVersion": ">=0.1.0-alpha.25",
   "updateManifestUrl": "https://raw.githubusercontent.com/cuespark/plugin-ai-actions/main/manifest.json",
   "downloadUrl": "https://github.com/cuespark/plugin-ai-actions/releases/download/v0.1.0-alpha.5/plugin-ai-actions.zip",
-  "sha256": "fabe03a669fe101f5b6afacfe285d5cf57c9d48fb554305fad998d94802c98af"
+  "sha256": "97e5f0c41735d2a0f7acf558e0fcdf816af5702700a481f1e876c9a5403b2f1e"
 }
